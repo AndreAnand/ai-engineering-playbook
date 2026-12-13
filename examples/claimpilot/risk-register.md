@@ -13,3 +13,4 @@
 | R7 | Model unavailable or too expensive | Dependency / cost | 2 | 2 | 4 | LiteLLM gateway with fallbacks; template writer gives the same decision with no model | System runs and passes all gates with no API key | Platform | Open |
 | R8 | Handlers trust a fluent note too much | Adoption | 2 | 2 | 4 | Every factual line cites a source; "the handler decides" stated in the note | Citation integrity 100 % on the eval sample; user feedback still to collect | Product | Open |
 | R9 | Nobody at Atlas can run it after hand-off | Ownership | 2 | 3 | 6 | ADRs, runbook, named owners per connector | 8 ADRs written; runbook planned for Sprint 5 | Manager | Open |
+| R10 | A dependency changes a security default silently | Dependency | 2 | 2 | 4 | Pinned versions; end-to-end checks in CI; Dependabot limited to minor/patch | Phoenix 23 auth change caught by the CI smoke check ([postmortem](postmortem-phoenix-auth.md)) | Platform | Open (ongoing) |

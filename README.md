@@ -25,7 +25,7 @@ Every template here comes with a **filled example** from [ClaimPilot](https://gi
 | Quality | [Eval policy](02-quality/eval-policy.md) | Before the first eval run | [example](examples/claimpilot/eval-policy.md) |
 | Quality | [Model rollout checklist](02-quality/model-rollout-checklist.md) | Before a model, prompt or provider change reaches users | [example](examples/claimpilot/rollout-llm-writer.md) |
 | Safety | [Connector security review](03-safety/connector-security-review.md) | Before an agent gets a new tool or data source | [example](examples/claimpilot/connector-security-review.md) |
-| Safety | [AI incident postmortem](03-safety/ai-incident-postmortem.md) | After a wrong decision, a leak, or an eval regression | [example](examples/claimpilot/postmortem-antifraud-routing.md) |
+| Safety | [AI incident postmortem](03-safety/ai-incident-postmortem.md) | After a wrong decision, a leak, or an eval regression | [routing bug](examples/claimpilot/postmortem-antifraud-routing.md) · [Phoenix auth](examples/claimpilot/postmortem-phoenix-auth.md) · [container path](examples/claimpilot/postmortem-promptfoo-path.md) |
 | Team | [Operating model](04-team/operating-model.md) | Setting up or reshaping an AI team | — |
 | Team | [AI engineer hiring rubric](04-team/hiring-rubric-ai-engineer.md) | Writing a job description and scoring candidates | — |
 | Team | [Interview loop](04-team/interview-loop.md) | Designing the interview process | — |
