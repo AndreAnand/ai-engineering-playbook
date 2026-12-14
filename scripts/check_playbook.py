@@ -14,6 +14,7 @@ REQUIRED = {
     "01-delivery/adr-template.md": ["Context", "Options", "Decision", "Consequences"],
     "02-quality/eval-policy.md": ["Gates", "Tracked, not gated", "Test data rules"],
     "02-quality/model-rollout-checklist.md": ["Before", "During", "After"],
+    "02-quality/game-day.md": ["Choosing the fault", "Hypothesis", "Method", "Checks", "Safety", "Report"],
     "03-safety/connector-security-review.md": ["The lethal trifecta check", "Review", "Trifecta verdict"],
     "03-safety/ai-incident-postmortem.md": ["Summary", "How it was found", "Root cause", "Actions", "Lessons"],
     "04-team/operating-model.md": ["Roles", "Who decides what", "Rituals"],
