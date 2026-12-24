@@ -1,6 +1,6 @@
 # Interview loop: AI engineer
 
-*Four interviews, about four hours in total. Each one scores specific dimensions of the [hiring rubric](hiring-rubric-ai-engineer.md), so no dimension is judged twice and none is skipped.*
+*Four interviews, about four hours in total. Each one scores specific dimensions of the [hiring rubric](hiring-rubric-ai-engineer.md), so none is skipped. Only "working with the business" is scored twice, on purpose: once by the hiring manager, once by the people who would work with the candidate.*
 
 | # | Interview | Length | Scores | Interviewer |
 |---|---|---|---|---|

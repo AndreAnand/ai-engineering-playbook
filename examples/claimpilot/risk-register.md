@@ -2,6 +2,8 @@
 
 > Filled example of the [risk register template](../../01-delivery/risk-register.md), as it stood at the end of Sprint 3. Closed risks are kept, with the evidence that closed them.
 
+## Register
+
 | ID | Risk | Category | L | I | Score | Mitigation | Evidence it works | Owner | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | R1 | Suspicious claim not sent to the anti-fraud unit | Decision quality | 2 | 3 | 6 | Routing rules in code, ordered by the procedure; safety metric computed from the procedure text | Decision eval: anti-fraud routing 100 % after the fix ([postmortem](postmortem-antifraud-routing.md)) | Engineering | Closed |

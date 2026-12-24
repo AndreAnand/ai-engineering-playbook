@@ -26,6 +26,7 @@ With all three, injected text can make the agent send private data out. **Allow 
 | External communication | *yes/no; where to* |
 | Data minimisation | *fields dropped at the boundary* |
 | Logging | *what is logged; confirm payloads and personal data are not* |
+| When it fails | *what the agent does on an error, a timeout and an empty answer; a decision that needs this data must stop or escalate* |
 | Kill switch | *the one command or action that stops it* |
 | Owner after hand-off | |
 

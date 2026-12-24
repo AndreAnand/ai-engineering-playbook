@@ -6,6 +6,8 @@
 
 *Start with the dependency that is most likely to fail in production and most damaging when it does. For an AI system that is usually the model provider or gateway: outage, rate limit, expired key, slow responses.*
 
+*Test "dead" and "hung" separately. A dead dependency fails in milliseconds; a hung one holds the user for as long as your timeouts and retries allow. Then test the data sources: a missing answer must never be read as a safe one (no fraud score is not a low fraud score).*
+
 | Fault | Why now | How to inject it |
 |---|---|---|
 | | | *e.g. stop the container, scale to 0, replace with a pod that never answers* |
@@ -30,10 +32,11 @@
 
 | Check | Threshold |
 |---|---|
-| Availability: every request answered | 100 % |
-| Correctness: decisions identical to the baseline | 100 % |
+| Availability: every request answered, with a result or a clear error | 100 % |
+| Correctness: decisions identical to the baseline, when the fault doesn't touch the data they need | 100 % |
+| Missing data stops or escalates the decision, never defaults to the safe-looking answer | 100 % |
 | The degradation is visible (reason given to the user or in logs) | 100 % |
-| Latency during the fault | *e.g. p95 ≤ 5 s* |
+| Latency during the fault, retries included | *e.g. p95 ≤ 5 s* |
 | Recovery without a restart | *e.g. within 60 s* |
 
 ## Safety

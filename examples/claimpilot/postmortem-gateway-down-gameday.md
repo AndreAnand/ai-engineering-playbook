@@ -48,7 +48,7 @@ A scripted game day with a written hypothesis, run against the real server on a 
 | Regression test: a slow-failing writer must not block a heartbeat coroutine | Detect | ✅ |
 | Game day runs in CI on every pull request | Detect | ✅ |
 | Rule in the agent's `CLAUDE.md`: never block the event loop | Prevent | ✅ |
-| Slow-gateway game day to set the writer's deadline | Detect | In progress |
+| [Slow-gateway game day](https://github.com/AndreAnand/claimpilot-platform/blob/main/docs/gamedays/2026-12-14-gateway-slow-kind.md) to set the writer's deadline: 90 s plus a retry became one 20 s deadline | Detect | ✅ |
 
 ## Lessons
 
