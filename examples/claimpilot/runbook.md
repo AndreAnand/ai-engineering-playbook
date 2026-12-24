@@ -31,7 +31,7 @@ Run `make` and `docker compose` commands from the `claimpilot-platform` folder.
 | Notes read like a template; `issues` says `writer error` | Gateway down | Same decision, template note. p95 2.7 s in the game day | `docker compose ps litellm`, then its logs |
 | Each triage takes about 20 s, then a template note | Gateway or provider hangs | Same decision, template note, at the 20 s deadline | `make llm-off` until the provider recovers |
 | Triage page or API returns an error | claims or warehouse MCP down | Nothing: no note rather than a guessed one | `docker compose ps`, restart the connector |
-| Note shows a "Data warnings" line starting with `fraud:` | The fraud query failed, the server is up | **An unsafe recommendation:** see Known limits | Treat as an incident. Handlers check the fraud score by hand |
+| Notes say "Check the fraud score by hand before any other action" | The fraud query fails, or has no row for the claim | No routing: the handler looks up the score in the BI dashboard first ([postmortem](postmortem-missing-fraud-score.md)) | `docker compose logs warehouse-mcp`; check that `copilot_readonly` can read `marts.int_fraud_signals` and that the claim is loaded |
 | `issues` lists guard findings (missing section, contradictory recommendation) | The model's draft was rejected | Same decision, template note | Read the traces; if frequent, `make llm-off` |
 
 ## Stop and switch back
@@ -54,7 +54,7 @@ Run `make` and `docker compose` commands from the `claimpilot-platform` folder.
 
 ## Known limits
 
-- **A failed fraud lookup is treated as "no fraud".** If the warehouse is up but the fraud query fails, the score is empty, the anti-fraud rule doesn't fire, and the claim gets an ordinary next step. A failed query leaves a data warning in the note; a query that returns no rows leaves none. Reproduced against the agent with stand-in connectors on 2026-12-24. Until it is fixed, a note without a fraud score must not be used.
+- **No fraud score, no recommendation.** While the fraud data is unavailable, every claim goes to a manual check. That is deliberate, and it means more work for handlers: tell them early.
 - **Photos and scanned forms are not read.** The note lists attachments it did not open.
 - **Only new motor claims** under procedure PRO-SIN-AUTO-004.
 
