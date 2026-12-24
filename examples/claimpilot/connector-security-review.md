@@ -16,6 +16,7 @@
 | External communication | None: the only outbound call is to SinistraNet |
 | Data minimisation | IBAN and account-holder name dropped in the anti-corruption layer; tested |
 | Logging | One JSON audit line per tool call (tool, ids, outcome, latency); no payloads |
+| When it fails | Claim unreadable: no note. Policy unreadable: the note says to check cover by hand. Garage or quote unreadable: a data warning in the note |
 | Kill switch | `docker compose stop claims-mcp`, or rotate `MCP_AUTH_TOKEN` |
 | Owner after hand-off | Atlas integration team |
 

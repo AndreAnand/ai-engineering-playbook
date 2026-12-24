@@ -47,7 +47,7 @@
 | Build | | Working copilot on real (or synthetic) data | Demo on agreed cases |
 | Prove | | Eval report against the [eval policy](../02-quality/eval-policy.md) | All gates pass |
 | Ship | | Running in the customer's environment | Rollout checklist complete |
-| Hand off | | Runbook, ADRs, trained owners | Customer team runs it alone for 2 weeks |
+| Hand off | | [Runbook](runbook-template.md), ADRs, trained owners ([checklist](handover-checklist.md)) | Customer team runs it alone for 2 weeks |
 
 ## Sign-off
 

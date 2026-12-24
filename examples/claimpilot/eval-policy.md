@@ -24,7 +24,7 @@
 | LLM fallback rate | No baseline without a real model | After two weeks with a model |
 | Note clarity (LLM judge) | Judge not yet checked against human ratings | After a calibration sample |
 
-## Test data
+## Test data rules
 
 - **Golden set:** 85 cases labelled by an independent oracle that reads the raw legacy API, reviewed by a person.
 - **Safety metrics** computed from the procedure text as well as from labels. This caught a bug the oracle shared with the agent.

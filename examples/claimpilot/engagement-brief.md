@@ -58,5 +58,9 @@ Full list: [risk register](risk-register.md).
 | Connect | 1 | Two read-only MCP servers, security reviews | Reviews done, policy tests pass | ✅ |
 | Build | 2 | Copilot: decide in code, write with the model, guard | Correct note for 61 synthetic claims | ✅ |
 | Prove | 3 | Eval suite and report | All gates at 100 % | ✅ |
-| Ship | 4 | Kubernetes, gateway, dashboards | Rollout checklist complete | Planned |
+| Ship | 4 | Kubernetes, gateway, dashboards | Rollout checklist complete | In progress |
 | Hand off | 5 | Runbook, specs, demo | Customer team runs it alone | Planned |
+
+## Sign-off
+
+None: the customer is fictional. In a real engagement, the business owner, the technical owner and security sign here before the build starts.

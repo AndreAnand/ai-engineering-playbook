@@ -42,4 +42,4 @@
 - Eval gates pass; new behaviour has golden cases.
 - Traces show every step; cost and latency are measured.
 - Connector reviews current; no new trifecta exposure.
-- Runbook and ADRs updated.
+- [Runbook](../01-delivery/runbook-template.md) and ADRs updated.

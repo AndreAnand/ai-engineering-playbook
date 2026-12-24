@@ -10,6 +10,7 @@
 - [ ] Cost per transaction measured on the golden set: before ___ / after ___.
 - [ ] Latency p50 / p95 measured: before ___ / after ___.
 - [ ] Fallback path tested: what users get when the model is slow, down or rejected by the guard.
+- [ ] One deadline covers the whole model call, retries and fallback model included, and the fallback model has time to answer within it.
 - [ ] Data handling unchanged, or the [connector security review](../03-safety/connector-security-review.md) updated.
 - [ ] The configuration can be switched back in one step (gateway route, feature flag or config value), and someone has tried it.
 

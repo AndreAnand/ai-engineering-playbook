@@ -21,10 +21,12 @@ Every template here comes with a **filled example** from [ClaimPilot](https://gi
 |---|---|---|---|
 | Delivery | [Engagement brief](01-delivery/engagement-brief.md) | Week 1: agree the problem, the measure of success and the limits | [example](examples/claimpilot/engagement-brief.md) |
 | Delivery | [Risk register](01-delivery/risk-register.md) | Kick-off, then every sprint review | [example](examples/claimpilot/risk-register.md) |
-| Delivery | [Architecture decision record](01-delivery/adr-template.md) | Any choice that is expensive to reverse | [8 real ADRs](https://github.com/AndreAnand/claimpilot-platform/tree/main/docs/adr) |
+| Delivery | [Architecture decision record](01-delivery/adr-template.md) | Any choice that is expensive to reverse | [real ADRs](https://github.com/AndreAnand/claimpilot-platform/tree/main/docs/adr) |
+| Delivery | [Runbook](01-delivery/runbook-template.md) | Before go-live: what the person on call needs when you aren't there | [draft](examples/claimpilot/runbook.md) |
+| Delivery | [Handover checklist](01-delivery/handover-checklist.md) | From the start of the build until the customer runs it alone | Planned (Sprint 5) |
 | Quality | [Eval policy](02-quality/eval-policy.md) | Before the first eval run | [example](examples/claimpilot/eval-policy.md) |
 | Quality | [Model rollout checklist](02-quality/model-rollout-checklist.md) | Before a model, prompt or provider change reaches users | [example](examples/claimpilot/rollout-llm-writer.md) |
-| Quality | [Game day](02-quality/game-day.md) | Before trusting a fallback: break a dependency on purpose and check a written hypothesis | [gateway down](https://github.com/AndreAnand/claimpilot-platform/blob/main/docs/gamedays/2026-12-14-gateway-down-kind.md) |
+| Quality | [Game day](02-quality/game-day.md) | Before trusting a fallback: break a dependency on purpose and check a written hypothesis | [gateway down](https://github.com/AndreAnand/claimpilot-platform/blob/main/docs/gamedays/2026-12-14-gateway-down-kind.md) · [gateway hangs](https://github.com/AndreAnand/claimpilot-platform/blob/main/docs/gamedays/2026-12-14-gateway-slow-kind.md) |
 | Safety | [Connector security review](03-safety/connector-security-review.md) | Before an agent gets a new tool or data source | [example](examples/claimpilot/connector-security-review.md) |
 | Safety | [AI incident postmortem](03-safety/ai-incident-postmortem.md) | After a wrong decision, a leak, or an eval regression | [routing bug](examples/claimpilot/postmortem-antifraud-routing.md) · [Phoenix auth](examples/claimpilot/postmortem-phoenix-auth.md) · [container path](examples/claimpilot/postmortem-promptfoo-path.md) · [gateway outage](examples/claimpilot/postmortem-gateway-down-gameday.md) |
 | Team | [Operating model](04-team/operating-model.md) | Setting up or reshaping an AI team | — |
@@ -37,7 +39,7 @@ Every template here comes with a **filled example** from [ClaimPilot](https://gi
 
 Copy a template into your project, delete the guidance in *italics*, and fill in the rest. Keep the filled documents next to the code they describe, so they change in the same pull requests.
 
-The repository checks itself: CI fails if a template loses a required section or if a link inside the playbook breaks (`python scripts/check_playbook.py`).
+The repository checks itself: CI fails if a template or its filled example loses a required section, if a template is missing from the table above, or if a link inside the playbook breaks (`python scripts/check_playbook.py`).
 
 ## About
 
